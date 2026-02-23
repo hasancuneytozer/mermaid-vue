@@ -28,11 +28,11 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-  App[App.vue] --> RouterView[<router-view>]
+  App[App.vue] --> RouterView["router-view"]
   RouterView --> UsersView[Users.vue]
 
-  UsersView --> UserForm[Form Alanı (Yeni Kullanıcı)]
+  UsersView --> UserForm["Form Alanı (Yeni Kullanıcı)"]
   UsersView --> UserTable[Kullanıcı Tablosu]
 
-  UserTable --> TableRow[Satır (user)]
+  UserTable --> TableRow["Satır (user)"]
 ```
